@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.env
+.envrc
+
+# Data / indices / artifacts (rebuildable)
+data/
+index/
+*.faiss
+*.bin
+*.pt
+*.onnx
+*.ckpt
+*.h5
+*.safetensors
+meta.json
+
+# Notebooks & misc
+.ipynb_checkpoints/
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Eval outputs (keep code, ignore big outputs)
+eval/*.csv
+eval/*.parquet
